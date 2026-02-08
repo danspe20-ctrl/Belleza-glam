@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda de Belleza</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fff5f7;
+      color: #333;
+    }
+
+    header {
+      background: #e91e63;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #c2185b;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+      background: #fce4ec;
+    }
+
+    .hero h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .producto {
+      background: white;
+      border-radius: 12px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .producto img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .precio {
+      color: #e91e63;
+      font-size: 1.2em;
+      margin: 10px 0;
+      font-weight: bold;
+    }
+
+    button {
+      background: #e91e63;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #c2185b;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Belleza Glam</h1>
+  <p>Productos de maquillaje y cuidado personal</p>
+</header>
+
+<nav>
+  <a href="#">Inicio</a>
+  <a href="#productos">Productos</a>
+  <a href="#">Contacto</a>
+</nav>
+
+<section class="hero">
+  <h1>Descubre tu mejor versión</h1>
+  <p>Maquillaje, skincare y más al mejor precio</p>
+</section>
+
+<section id="productos" class="productos">
+
+  <div class="producto">
+    <img src="https://via.placeholder.com/250x200" alt="Labial">
+    <h3>Labial Mate</h3>
+    <p class="precio">$12.99</p>
+    <button onclick="comprar('Labial Mate')">Comprar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://via.placeholder.com/250x200" alt="Base">
+    <h3>Base Líquida</h3>
+    <p class="precio">$18.50</p>
+    <button onclick="comprar('Base Líquida')">Comprar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://via.placeholder.com/250x200" alt="Crema">
+    <h3>Crema Hidratante</h3>
+    <p class="precio">$22.00</p>
+    <button onclick="comprar('Crema Hidratante')">Comprar</button>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 Belleza Glam - Todos los derechos reservados</p>
+</footer>
+
+<script>
+  function comprar(producto) {
+    alert("Has agregado " + producto + " al carrito 🛒");
+  }
+</script>
+
+</body>
+</html>
